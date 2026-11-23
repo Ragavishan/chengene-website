@@ -258,4 +258,24 @@ export const scientificHighlights: ScientificHighlight[] = [
       "/engagement/rcgm-approval-chengene-private-limited-2026-1.jpg",
     ],
 },
+
+
+{
+  year: "2026",
+  date: "19 November 2026",
+  category: "Industry–Institute Summit",
+  type: "event",
+  slug: "industry-institute-summit-8-simats-2026",
+  title:
+    "Chengene Private Limited Represents Industry at Industry–Institute Summit 8.0 – 2026, SIMATS, Chennai",
+  location: "Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India",
+  description:
+    "Mr. Sivasakthi Paramasivam, Senior Research Associate at Chengene Private Limited, participated as a Panelist at Industry–Institute Summit 8.0 – 2026, held at Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai.\n\nHe was part of the panel discussion titled “BioE3 Policy and the Future of Biotechnology: Industry Perspectives on Innovation, Sustainability and Employment.”\n\nThe discussion provided an opportunity to share industry perspectives and exchange insights with distinguished academicians, industry leaders, fellow panellists and students on the evolving biotechnology landscape, emerging industrial opportunities, sustainable innovation, industry–academia collaboration and future employment prospects.\n\nHis participation reflected the importance of strengthening engagement between academic institutions and the biotechnology industry, particularly in translating scientific research into industrial applications, promoting innovation and developing industry-ready talent.\n\nSpecial thanks to Prof. Bharanidharan for providing this opportunity and encouragement.\n\nChengene Private Limited looks forward to continued engagement with academic institutions, research organisations and industry stakeholders to foster collaborative research, innovation and the advancement of biotechnology.\n\nChengene Private Limited\nBridging Research, Innovation and Industry.",
+  image:
+    "/engagement/industry-institute-summit-simats-2026-1.jpeg",
+  gallery: [
+    "/engagement/industry-institute-summit-simats-2026-1.jpeg",
+  ],
+},
+
 ];
