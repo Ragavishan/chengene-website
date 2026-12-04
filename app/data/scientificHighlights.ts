@@ -278,4 +278,24 @@ export const scientificHighlights: ScientificHighlight[] = [
   ],
 },
 
+
+{
+  year: "2026",
+  date: "24 November 2026",
+  category: "Industry Panel Discussion",
+  type: "event",
+  slug: "thermo-fisher-luminary-series-2026",
+  title: "CHENGENE at The Luminary Series – Thermo Fisher Scientific",
+  location: "Hotel Trident, Meenambakkam, Chennai, India",
+  description:
+    "Dr. V. K. Prasannaswaamy, Chief Scientist at Chengene Private Limited, was cordially invited by Thermo Fisher Scientific to The Luminary Series, an exclusive evening bringing together thought leaders for scientific dialogue, innovation and knowledge exchange.\n\nThe panel discussion brought together eminent pharmaceutical and biopharmaceutical scientists and covered key topics shaping the biotechnology and biopharmaceutical industries.\n\nSustainability: Energy consumption, environmental impact, waste reduction and equipment lifecycle.\n\nGovernment Policies: India's BioE3 Policy, regulatory developments and support for biotechnology innovation.\n\nQuality and Compliance: GMP, equipment qualification, audit readiness, data integrity and 21 CFR Part 11.\n\nTechnology and Infrastructure: Controlled-temperature storage, bioprocessing, sample protection and relevant Thermo Fisher CTS solutions.\n\nIndustry Partnerships: How Thermo Fisher can support customers through equipment, training, service and validation.\n\nThe discussion provided an opportunity to exchange industry perspectives on sustainable innovation, regulatory expectations, technology advancement and collaborative partnerships.\n\nChengene Private Limited values continued engagement with leading scientific organisations and industry experts to support research, innovation and the advancement of biotechnology.",
+  image:
+    "/engagement/thermo-fisher-luminary-series-2026.jpeg",
+  gallery: [
+    "/engagement/thermo-fisher-luminary-series-2026-1.jpeg",
+    "/engagement/thermo-fisher-luminary-series-2026-2.jpeg",
+    "/engagement/thermo-fisher-luminary-series-2026-3.jpeg",
+  ],
+},
+
 ];
